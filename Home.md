@@ -18,3 +18,7 @@ Prior to using this package, an expression matrix of transcript counts should be
 To use this package in a Jupyter Notebook or in a python script, please see [this example](https://github.com/yhhc2/IsoRanker/tree/main/examples/Scripts/Python_workflow_script).
 
 To use this package in the console, please see [this example](https://github.com/yhhc2/IsoRanker/blob/main/examples/Scripts/Command_line_script/shell_workflow.sh).
+
+To see an example of input files needed for this package, please see [this directory](https://github.com/yhhc2/IsoRanker/tree/main/examples/Input).
+
+To see an example of output files produced by the package, please see [this directory](https://github.com/yhhc2/IsoRanker/tree/main/examples/Output/Output).
