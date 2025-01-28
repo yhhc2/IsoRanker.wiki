@@ -12,3 +12,9 @@ Prior to using this package, an expression matrix of transcript counts should be
 ## Installation
 
 `pip install git+https://github.com/yhhc2/IsoRanker.git`
+
+## Usage
+
+To use this package in a Jupyter Notebook or in a python script, please see this example.
+
+To use this package in the console, please see [this example](https://github.com/yhhc2/IsoRanker/blob/main/examples/Scripts/Command_line_script/shell_workflow.sh).
