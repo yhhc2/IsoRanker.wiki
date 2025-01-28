@@ -1,0 +1,10 @@
+## Introduction
+
+This package takes in bulk transcript sequencing data and calculates test statistics that can be used to rank isoforms and genes undergoing functional changes in a sample compared to other samples.
+
+Prior to using this package, an expression matrix of transcript counts should be obtained where the rows are samples and the columns are isoforms. Using this expression matrix along with annotation files for the samples and the isoforms, test statistics can be calculated for different functional effects:
+* **Nonsense mediated decay (NMD)**: isoforms/genes expressed higher with CHX compared to non-CHX.
+* **Expression outlier**: differentially expressed (gain or loss of expression) isoforms/genes compared to control individuals.
+* **Allelic Imbalance**: genes with haplotype-specific gain or loss of expression.
+
+![Ranking](https://github.com/user-attachments/assets/bc17da37-f548-4a6d-b033-b79cdc8b55f9)
