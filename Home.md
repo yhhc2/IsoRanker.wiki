@@ -8,3 +8,7 @@ Prior to using this package, an expression matrix of transcript counts should be
 * **Allelic Imbalance**: genes with haplotype-specific gain or loss of expression.
 
 ![Ranking](https://github.com/user-attachments/assets/bc17da37-f548-4a6d-b033-b79cdc8b55f9)
+
+## Installation
+
+`pip install git+https://github.com/yhhc2/IsoRanker.git`
