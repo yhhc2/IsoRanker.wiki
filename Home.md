@@ -9,6 +9,8 @@ Prior to using this package, an expression matrix of transcript counts should be
 
 ![Ranking](https://github.com/user-attachments/assets/bc17da37-f548-4a6d-b033-b79cdc8b55f9)
 
+For specifics on how the test statistics are calculated and used for ranking isoforms, please [see these slides](https://docs.google.com/presentation/d/1QMtpavZtk7WnvgzzZJHgNS349EH08Kvn/edit#slide=id.p1)
+
 ## Installation
 
 `pip install git+https://github.com/yhhc2/IsoRanker.git`
