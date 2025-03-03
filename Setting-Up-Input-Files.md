@@ -1,6 +1,6 @@
 ## Using IsoSeq Data
 
-If you are using IsoSeq data, the input files needed for this package can be obtained be using this workflow: [https://github.com/StergachisLab/IsoSeq_smk](https://github.com/StergachisLab/IsoSeq_smk)
+If you are using IsoSeq data, the input files needed for this package can be obtained using this workflow: [https://github.com/StergachisLab/IsoSeq_smk](https://github.com/StergachisLab/IsoSeq_smk)
 
 This schematic summarizes some of they key features of the workflow using 2 patients as an example:
 ![Joint_isoseq_processing](https://github.com/user-attachments/assets/bafa2ced-b0f3-4111-9488-e46f45d50141)
