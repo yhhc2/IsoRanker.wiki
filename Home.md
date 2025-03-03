@@ -11,7 +11,11 @@ Prior to using this package, an expression matrix of transcript counts should be
 
 For specifics on how the test statistics are calculated and used for ranking isoforms, please [see these slides](https://docs.google.com/presentation/d/1QMtpavZtk7WnvgzzZJHgNS349EH08Kvn/edit#slide=id.p1)
 
-For a general interpretation, the test statistic value is a value assigned to each isoform-patient combination or gene-patient combination that quantifies the **magnitude of functional changes** (e.g. NMD, LOE, GOE, allelic imbalance) the isoform or gene is undergoing within the patient. The large the test statistic value, the more functional change is occurring. To determine if the **uniqueness of the functional changes** (e.g. the isoform or gene is only undergoing significant functional changes in patient A compared to the rest of the patients in the cohort) a median based z-score of the test statistic is calculated for each isoform-patient combination or gene-patient combination. 
+Two values will be calculated for each isoform-patient combination or gene-patient combination:
+1. Test statistic: This measures the magnitude of functional change the isoform or gene is undergoing within the patient. 
+2. Median based Z-score of the test-statistic: This measures the uniqueness of functional change the isoform or gene is undergoing within the patient compared to the other patients in the expression matrix.
+
+The test statistic and median based Z-score can then be used to rank the isoforms and genes within each patient based on whether they are undergoing large magnitude and unique functional effects within the patient.
 
 ## Installation
 
