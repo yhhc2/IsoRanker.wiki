@@ -11,6 +11,8 @@ Prior to using this package, an expression matrix of transcript counts should be
 
 For specifics on how the test statistics are calculated and used for ranking isoforms, please [see these slides](https://docs.google.com/presentation/d/1QMtpavZtk7WnvgzzZJHgNS349EH08Kvn/edit#slide=id.p1)
 
+For a general interpretation, the test statistic value is a value assigned to each isoform-patient combination or gene-patient combination that quantifies the **magnitude of functional changes** (e.g. NMD, LOE, GOE, allelic imbalance) the isoform or gene is undergoing within the patient. The large the test statistic value, the more functional change is occurring. To determine if the **uniqueness of the functional changes** (e.g. the isoform or gene is only undergoing significant functional changes in patient A compared to the rest of the patients in the cohort) a median based z-score of the test statistic is calculated for each isoform-patient combination or gene-patient combination. 
+
 ## Installation
 
 `pip install git+https://github.com/yhhc2/IsoRanker.git`
