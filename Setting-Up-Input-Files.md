@@ -1,4 +1,4 @@
-## Using IsoSeq Data
+## Using IsoSeq Data (Option 1)
 
 If you are using IsoSeq data, the input files needed for this package can be obtained using this workflow: [https://github.com/StergachisLab/IsoSeq_smk](https://github.com/StergachisLab/IsoSeq_smk)
 
