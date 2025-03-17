@@ -23,6 +23,8 @@ The test statistic and median based Z-score can then be used to rank the isoform
 
 ## Usage
 
+Using toy examples with random data, I show how to structure the input for different use-cases for this package, how to use the package, and what the structure of the output files should look like:
+
 1. If you have long-read transcript data and you are hoping to find gene/isoform expression outliers, please see: [https://github.com/yhhc2/IsoRanker/tree/main/examples/Expression](https://github.com/yhhc2/IsoRanker/tree/main/examples/Expression)
 
 2. If you have long-read transcript data with haplotype phasing information and you are hoping to find gene/isoform expression outliers and allelic imbalance outliers, please see: [https://github.com/yhhc2/IsoRanker/tree/main/examples/Expression_AllelicImbalance](https://github.com/yhhc2/IsoRanker/tree/main/examples/Expression_AllelicImbalance)
