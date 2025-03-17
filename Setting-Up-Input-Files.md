@@ -6,3 +6,7 @@ This schematic summarizes some of they key features of the workflow using 2 pati
 ![Joint_isoseq_processing](https://github.com/user-attachments/assets/bafa2ced-b0f3-4111-9488-e46f45d50141)
 
 This workflow creates a combined read_stat.txt file that contains transcript reads from all samples and the isoform assigned to each read. It also creates a pigeon_classification.txt file that provides annotations for each isoform. 
+
+## Using Pre-made Expression Matrix (Option 2)
+
+To be added
