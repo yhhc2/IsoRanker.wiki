@@ -9,4 +9,4 @@ This workflow creates a combined read_stat.txt file that contains transcript rea
 
 ## Using Pre-made Expression Matrix (Option 2)
 
-To be added
+If you are using a pre-made expression matrix where the rows are isoforms and columns are samples, then please follow the instructions in the Jupyter notebooks for Option 2 when assigning the input file paths.
