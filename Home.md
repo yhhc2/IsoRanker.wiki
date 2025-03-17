@@ -12,7 +12,7 @@ Prior to using this package, an expression matrix of transcript counts should be
 For specifics on how the test statistics are calculated and used for ranking isoforms, please [see these slides](https://docs.google.com/presentation/d/1QMtpavZtk7WnvgzzZJHgNS349EH08Kvn/edit#slide=id.p1)
 
 Two values will be calculated for each isoform-patient combination or gene-patient combination:
-1. Test statistic: This measures the magnitude of functional change the isoform or gene is undergoing within the patient. A larger test statistic value indicates a stronger functional effect. 
+1. Test statistic: This measures the amount of functional change the isoform or gene is undergoing within the patient. A larger test statistic value indicates a stronger functional effect. 
 2. Median based Z-score of the test-statistic: This measures the uniqueness of functional change the isoform or gene is undergoing within the patient compared to the other patients in the expression matrix. A larger median based Z-score indicates a more unique functional effect.
 
 The test statistic and median based Z-score can then be used to rank the isoforms and genes within each patient based on whether they are undergoing large magnitude and unique functional effects within the patient.
